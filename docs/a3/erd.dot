@@ -1,0 +1,18 @@
+digraph ERD {
+  graph [rankdir=TB, bgcolor="white", splines=polyline, nodesep=.6, ranksep=.7, fontname="DejaVu Sans", label="Conceptual ERD: event ticketing", labelloc=t];
+  node [shape=record, style="rounded,filled", fillcolor="#f5f7fa", color="#425466", fontname="DejaVu Sans", fontsize=15];
+  edge [fontname="DejaVu Sans", fontsize=13, color="#425466"];
+  Venue [label="{Venue|venueId • name • address • city}"];
+  Event [label="{Event|eventId • title • startsAt • status}"];
+  TicketTier [label="{TicketTier|tierId • name • price • capacity}"];
+  Attendee [label="{Attendee|attendeeId • name • email}"];
+  Order [label="{Order|orderId • createdAt • total • status}"];
+  Ticket [label="{Ticket|ticketId • qrCode • status}"];
+  Venue -> Event [label="1 → 0..many (5–40/year)"];
+  Event -> TicketTier [label="1 → 2..5"];
+  Attendee -> Order [label="1 → 0..many (0–10/year)"];
+  Event -> Order [label="1 → 0..many (0–500)"];
+  Order -> Ticket [label="1 → 1..8"];
+  Event -> Ticket [label="1 → 0..many (0–2,000)"];
+  Attendee -> Ticket [style=dashed, label="1 → 0..many (0–20/year)"];
+}
