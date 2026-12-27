@@ -11,7 +11,7 @@ This is a design assignment. It does not create or modify the live `aitu_events`
 - `docs/a3/report.md`: editable report source, including workload, decisions, fields, patterns and queries.
 - `docs/a3/erd.png`, `docs/a3/crd.png`: conceptual ERD and MongoDB CRD. Editable Graphviz sources are beside them.
 - `data/samples/*.json`: one valid Extended JSON example for each of the five collections.
-- `A3_Nataliyev_Daniyar_SE-2536.pdf`: report for review. Rename if the course wants the other team member in the filename.
+- [Nauryzbay_Daniyar.pdf](Nauryzbay_Daniyar.pdf): team report for review.
 
 ## Before submission
 
