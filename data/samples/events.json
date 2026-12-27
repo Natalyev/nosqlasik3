@@ -1,0 +1,14 @@
+{
+  "_id": "EV101",
+  "title": "AITU Technology Forum",
+  "category": "conference",
+  "startsAt": {"$date": "2027-02-20T10:00:00Z"},
+  "status": "published",
+  "venueId": "V001",
+  "venueSnapshot": {"name": "AITU Main Hall", "city": "Astana"},
+  "tiers": [
+    {"tierId": "STANDARD", "name": "Standard", "price": {"$numberDecimal": "2500.00"}, "capacity": 300, "remaining": 298},
+    {"tierId": "STUDENT", "name": "Student", "price": {"$numberDecimal": "1500.00"}, "capacity": 100, "remaining": 100}
+  ],
+  "ticketsSold": 2
+}

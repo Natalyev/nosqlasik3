@@ -1,0 +1,6 @@
+{
+  "_id": "A001",
+  "name": "Aruzhan Sarsenbayeva",
+  "email": "aruzhan.sarsenbayeva@example.com",
+  "createdAt": {"$date": "2027-01-10T08:30:00Z"}
+}

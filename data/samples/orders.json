@@ -1,0 +1,9 @@
+{
+  "_id": "O001",
+  "attendeeId": "A001",
+  "eventId": "EV101",
+  "createdAt": {"$date": "2027-02-01T12:00:00Z"},
+  "status": "confirmed",
+  "items": [{"tierId": "STANDARD", "qty": 2, "unitPrice": {"$numberDecimal": "2500.00"}}],
+  "total": {"$numberDecimal": "5000.00"}
+}

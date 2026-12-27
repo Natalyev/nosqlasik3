@@ -1,0 +1,16 @@
+digraph CRD {
+  graph [rankdir=TB, bgcolor="white", splines=polyline, nodesep=.45, ranksep=.8, fontname="DejaVu Sans", label="MongoDB CRD: collections, embedded fields, references", labelloc=t];
+  node [shape=record, style="rounded,filled", fillcolor="#f5f7fa", color="#425466", fontname="DejaVu Sans", fontsize=15];
+  edge [fontname="DejaVu Sans", fontsize=13, color="#425466"];
+  venues [label="{venues|_id, name, city, address}"];
+  events [label="{events|_id, title, startsAt, status|venueId → venues._id|venueSnapshot: name, city|tiers[]: tierId, price, remaining|ticketsSold (computed)}"];
+  attendees [label="{attendees|_id, name, email}"];
+  orders [label="{orders|_id, attendeeId → attendees._id|eventId → events._id|items[]: tierId, qty, unitPrice|total, createdAt, status}"];
+  tickets [label="{tickets|_id, eventId, orderId, attendeeId|tierId, qrCode, status}"];
+  venues -> events [label="1 → many (reference + snapshot)"];
+  attendees -> orders [label="1 → many (reference)"];
+  events -> orders [label="1 → many (reference)"];
+  orders -> tickets [label="1 → 1..8 (reference)"];
+  events -> tickets [label="1 → many (reference)"];
+  attendees -> tickets [style=dashed, label="1 → many (reference)"];
+}

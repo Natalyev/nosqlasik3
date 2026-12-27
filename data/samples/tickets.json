@@ -1,0 +1,9 @@
+{
+  "_id": "T001",
+  "eventId": "EV101",
+  "orderId": "O001",
+  "attendeeId": "A001",
+  "tierId": "STANDARD",
+  "qrCode": "AITU-2027-EV101-T001",
+  "status": "valid"
+}
